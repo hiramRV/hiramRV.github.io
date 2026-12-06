@@ -16,7 +16,6 @@ github_username: HiramRV
 linkedin_username: Stevenrv
 google_analytics: G-1DYFDZZERL
 header_pages:
-  - index.md
   - blog.md
   - programming-projects.md
   - other-projects.md
